@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+        "baseUrl": "./src",
+        "esModuleInterop": true,
+        "paths": {
+            "@constants/*":["constants/*"],
+            "@helper/*":["helper/*"],
+            "@service/*":["service/*"],
+            "@endpoints/*":["endpoints/*"],
+            "@testData/*":["../testData/*"]
+        }
+    }
+}
